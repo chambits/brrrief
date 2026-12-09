@@ -1,5 +1,7 @@
 # Brrrief
 
+[![CI](https://github.com/chambits/brrrief/actions/workflows/ci.yml/badge.svg)](https://github.com/chambits/brrrief/actions/workflows/ci.yml)
+
 A daily brief for a software team's standup. It turns yesterday's Jira and GitHub activity into one
 page the team steps through together: what is waiting for review, what each person moved, and which
 tickets have gone cold.
