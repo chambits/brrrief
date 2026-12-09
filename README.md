@@ -1,6 +1,9 @@
 # Brrrief
 
 [![CI](https://github.com/chambits/brrrief/actions/workflows/ci.yml/badge.svg)](https://github.com/chambits/brrrief/actions/workflows/ci.yml)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
+**[Website](https://brrrief.xyz)** · **[Live demo](https://brrrief.xyz/demo)** · [Setup guide](docs/setup.md) · [How it works](docs/how-it-works.md)
 
 A daily brief for a software team's standup. It turns yesterday's Jira and GitHub activity into one
 page the team steps through together: what is waiting for review, what each person moved, and which
@@ -100,6 +103,13 @@ node scripts/chat.mjs --dry                        # print the chat message with
 
 Each of these sits on one side of the day's JSON file, so another can be added without touching the
 rest. See [Extending it](docs/how-it-works.md#extending-it).
+
+## Contributing
+
+Bug reports, fixes and new trackers or chats are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md)
+first: it covers the checks to run, the page rules every change keeps, and how to keep real team
+data out of issues and pull requests. Report security problems privately, as
+[SECURITY.md](SECURITY.md) describes.
 
 ## Licence
 

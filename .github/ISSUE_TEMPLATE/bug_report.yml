@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the brief, the collector or the website doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please leave out real ticket keys, summaries, names and Jira addresses. Use the demo team, or replace them with invented ones.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: Steps, a command, or a cut-down day's file with invented data.
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part
+      options:
+        - The brief page
+        - The collector routine
+        - The config or its check
+        - The chat message
+        - The website
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or date of your fork
+      placeholder: e.g. a1b2c3d, or "synced 2026-12-10"

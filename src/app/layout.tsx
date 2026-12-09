@@ -12,6 +12,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: 'Brrrief', template: '%s · Brrrief' },
   description: 'The daily brief on what moved, what needs attention and what has gone cold.',
+  openGraph: { siteName: 'Brrrief', type: 'website' },
+  twitter: { card: 'summary_large_image' },
   // The page shows a team's names and ticket summaries; keep it out of search engines.
   robots: { index: false, follow: false },
 };
