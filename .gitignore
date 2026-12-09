@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.vercel/
+.env*
+.playwright-mcp/
+# Design mocks stay out of the repository.
+mocks/
+.vercel
+.env*.local

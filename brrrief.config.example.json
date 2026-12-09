@@ -1,0 +1,131 @@
+{
+  "workspaceId": "demo",
+  "timeZone": "Europe/Lisbon",
+  "jira": {
+    "site": "example.atlassian.net",
+    "project": "BIKE",
+    "ignoreIssueTypes": [
+      "Epic"
+    ]
+  },
+  "github": {
+    "repos": [
+      "example/bike-rental"
+    ]
+  },
+  "statuses": {
+    "backlog": [
+      "Open",
+      "To Do"
+    ],
+    "todo": [
+      "To Do"
+    ],
+    "onHold": [
+      "On Hold"
+    ],
+    "active": [
+      "In Progress",
+      "Ready for Review",
+      "In Review",
+      "Approved",
+      "On Staging"
+    ],
+    "done": [
+      "Done"
+    ],
+    "closedWithoutWork": [
+      "Won't Do"
+    ],
+    "itemState": {
+      "In Progress": {
+        "state": "in_progress"
+      },
+      "Ready for Review": {
+        "state": "in_review",
+        "statusLabel": "Ready for review"
+      },
+      "In Review": {
+        "state": "in_review"
+      },
+      "Approved": {
+        "state": "in_review",
+        "statusLabel": "Approved"
+      },
+      "On Staging": {
+        "state": "in_review",
+        "statusLabel": "On staging"
+      },
+      "Done": {
+        "state": "done"
+      },
+      "Won't Do": {
+        "state": "done",
+        "statusLabel": "Won't do"
+      }
+    },
+    "waitingForReview": [
+      "Ready for Review",
+      "In Review"
+    ]
+  },
+  "ice": {
+    "stuckAfterDays": 7
+  },
+  "backlogWaitingDays": 14,
+  "artifact": {
+    "url": "https://claude.ai/artifact/your-artifact-id"
+  },
+  "chat": {
+    "enabled": false,
+    "kind": "google-chat"
+  },
+  "avatars": {
+    "set": "voxel-art"
+  },
+  "people": [
+    {
+      "personId": "p-nadia",
+      "name": "Nadia",
+      "role": "Mobile",
+      "jiraName": "Nadia Example",
+      "github": "nadia-example"
+    },
+    {
+      "personId": "p-emeka",
+      "name": "Emeka",
+      "role": "BE",
+      "jiraName": "Emeka Example",
+      "github": "emeka-example"
+    },
+    {
+      "personId": "p-ingrid",
+      "name": "Ingrid",
+      "role": "FE",
+      "jiraName": "Ingrid Example",
+      "github": "ingrid-example"
+    },
+    {
+      "personId": "p-paulo",
+      "name": "Paulo",
+      "role": "BE",
+      "jiraName": "Paulo Example",
+      "github": "paulo-example"
+    },
+    {
+      "personId": "p-yuki",
+      "name": "Yuki",
+      "role": "Mobile",
+      "jiraName": "Yuki Example",
+      "github": "yuki-example"
+    },
+    {
+      "personId": "p-hana",
+      "name": "Hana",
+      "role": "QA",
+      "jiraName": "Hana Example",
+      "github": "hana-example"
+    }
+  ],
+  "rowsPerPerson": 6
+}

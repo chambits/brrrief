@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Brrrief">
+  <polygon points="3,9 8,4 29,4 24,9" fill="#D6ECFF" stroke="#1F2340" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="24,9 29,4 29,24 24,29" fill="#7FB3E8" stroke="#1F2340" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="9" y="12" width="9" height="12" fill="#FFFFFF" stroke="#1F2340" stroke-width="1.6"/>
+  <rect x="9.8" y="12.8" width="7.4" height="2.6" fill="#FFD23F"/>
+  <rect x="3" y="9" width="21" height="20" fill="#A9D6FF" fill-opacity="0.55" stroke="#1F2340" stroke-width="2"/>
+  <polygon points="5,26 5,18 12,11 15,11" fill="#FFFFFF" opacity="0.6"/>
+</svg>
