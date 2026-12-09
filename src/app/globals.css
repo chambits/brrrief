@@ -524,6 +524,15 @@ h1, h2, p { margin: 0; }
 .landing-rules { margin: 6px 0 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; }
 .landing-rules > div { padding: 14px 0; border-top: 2.5px dashed var(--rule); }
 .landing-rules dd { margin: 4px 0 0; color: var(--muted); }
+.chat-card { max-width: 640px; margin: 6px 0 0; display: flex; flex-direction: column; gap: 10px; padding: 16px 22px 20px; background: var(--paper); border: 3px solid var(--ink); border-radius: 8px; box-shadow: 5px 5px 0 var(--ink); font-size: 16px; }
+.chat-card figcaption { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 2.5px dashed var(--rule); }
+.chat-card figcaption > span { display: flex; flex-direction: column; line-height: 1.25; }
+.chat-card figcaption strong { font-family: var(--display); font-weight: 800; font-size: 19px; }
+.chat-card figcaption span span, .chat-card > p { color: var(--muted); }
+.chat-card h3 { font-family: var(--display); font-weight: 800; font-size: 17px; line-height: 1.3; }
+.chat-card section { display: flex; flex-direction: column; gap: 2px; padding-top: 4px; }
+.chat-card h3 { margin: 0 0 2px; }
+.chat-card .btn { margin-top: 6px; }
 .landing-run { margin: 6px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .landing-run li { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; background: var(--paper); border: 3px solid var(--ink); border-radius: 8px; box-shadow: 5px 5px 0 var(--ink); }
 .landing-run strong { font-family: var(--display); font-weight: 800; font-size: 21px; line-height: 1.2; }

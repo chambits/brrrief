@@ -4,6 +4,7 @@ import { CubeIcon } from '@/components/art';
 import { IceTicket } from '@/components/ice';
 import { Logo } from '@/components/Logo';
 import { Avatar } from '@/components/panels';
+import { chatOutline } from '@/chat/outline';
 import { ICE_TIERS, ICE_TIER_ORDER } from '@/ice/tiers';
 import { loadDemo } from '@/recap/load';
 import { buildView } from '@/recap/view';
@@ -38,7 +39,10 @@ export default function LandingPage() {
   const demoDay = loadDemo().days.at(-1);
   const people = demoDay?.people.slice(0, 3) ?? [];
   // The demo teammate with the longest list stands in for a busy day.
-  const busiest = demoDay ? buildView(demoDay).people.toSorted((a, b) => b.rows.length - a.rows.length)[0] : undefined;
+  const demoView = demoDay ? buildView(demoDay) : undefined;
+  const busiest = demoView?.people.toSorted((a, b) => b.rows.length - a.rows.length)[0];
+  // The same message the routine posts, built from the demo day. The ice section is left out to keep it short.
+  const chat = demoView ? chatOutline(demoView, '/demo') : undefined;
 
   const steps = [
     { icon: <CubeIcon tone="yellow" />, name: 'Today', text: 'Up to three blockers nobody is on, anything that came back, and how much is in the ice.' },
@@ -145,6 +149,44 @@ export default function LandingPage() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className="landing-section">
+        <h2>A nudge in your team chat</h2>
+        <p>Optional: each morning the routine can also post the day’s forecast to Google Chat or Slack, with a button to the brief. Like the Today step, it names tickets, never people.</p>
+        {chat ? (
+          <figure className="chat-card">
+            <figcaption>
+              <Logo variant="mark" size={34} />
+              <span>
+                <strong>Brrrief</strong>
+                <span>Daily brief · {chat.title}</span>
+              </span>
+            </figcaption>
+            <p>{chat.lead}</p>
+            {chat.sections.slice(0, 3).map((section) => (
+              <section key={section.header}>
+                <h3>{section.header}</h3>
+                {section.lines.map((line, k) => (
+                  <p key={k}>
+                    {line.map((part, j) =>
+                      typeof part === 'string' ? (
+                        part
+                      ) : (
+                        <span key={j} className="key">
+                          {part.key}
+                        </span>
+                      ),
+                    )}
+                  </p>
+                ))}
+              </section>
+            ))}
+            <Link className="btn landing-btn" href={chat.briefUrl}>
+              Open the brief
+            </Link>
+          </figure>
+        ) : null}
       </section>
 
       <section className="landing-section">
