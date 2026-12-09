@@ -522,6 +522,7 @@ h1, h2, p { margin: 0; }
 .landing-icon img { filter: drop-shadow(1.5px 0 0 var(--ink)) drop-shadow(-1.5px 0 0 var(--ink)) drop-shadow(0 1.5px 0 var(--ink)) drop-shadow(0 -1.5px 0 var(--ink)); }
 .landing-icon img + img { margin-left: -4px; }
 .landing-rules { margin: 6px 0 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; }
+.landing-rules.is-three { grid-template-columns: repeat(3, 1fr); gap: 0 20px; }
 .landing-rules > div { padding: 14px 0; border-top: 2.5px dashed var(--rule); }
 .landing-rules dd { margin: 4px 0 0; color: var(--muted); }
 .chat-card { max-width: 640px; margin: 6px 0 0; display: flex; flex-direction: column; gap: 10px; padding: 16px 22px 20px; background: var(--paper); border: 3px solid var(--ink); border-radius: 8px; box-shadow: 5px 5px 0 var(--ink); font-size: 16px; }
@@ -552,7 +553,7 @@ h1, h2, p { margin: 0; }
   .recall { padding: 12px 14px 6px; }
   .recall .line { flex-wrap: wrap; gap: 4px 10px; }
   .recall .line > span:last-child { flex-basis: 100%; }
-  .landing-rules { grid-template-columns: 1fr; }
+  .landing-rules, .landing-rules.is-three { grid-template-columns: 1fr; }
   .landing-run { grid-template-columns: 1fr; }
 }
 @media (max-width: 360px) {

@@ -151,7 +151,7 @@ export default function LandingPage() {
         </ol>
       </section>
 
-      <section className="landing-section">
+      <section className="landing-section" id="chat">
         <h2>A nudge in your team chat</h2>
         <p>Optional: each morning the routine can also post the day’s forecast to Google Chat or Slack, with a button to the brief. Like the Today step, it names tickets, never people.</p>
         {chat ? (
@@ -214,7 +214,7 @@ export default function LandingPage() {
             </li>
           ))}
         </ol>
-        <dl className="landing-rules">
+        <dl className="landing-rules is-three">
           <div>
             <dt>What you need</dt>
             <dd>A Jira Cloud project, your GitHub repositories, and a Claude plan that includes Claude Code routines.</dd>
@@ -222,6 +222,12 @@ export default function LandingPage() {
           <div>
             <dt>Your tickets stay yours</dt>
             <dd>The data lives in your private fork and your private brief. No Brrrief service ever sees it.</dd>
+          </div>
+          <div>
+            <dt>
+              Optional: a <a href="#chat">morning message</a>
+            </dt>
+            <dd>Post the day’s forecast to Google Chat or Slack. It takes a webhook and two lines of config.</dd>
           </div>
         </dl>
         <div className="hero-actions">
