@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CubeIcon } from '@/components/art';
-import { EarlyAccess } from '@/components/EarlyAccess';
 import { IceTicket } from '@/components/ice';
 import { Logo } from '@/components/Logo';
 import { Avatar } from '@/components/panels';
@@ -31,8 +30,6 @@ const RULES = [
 
 export default function LandingPage() {
   const demoDay = loadDemo().days.at(-1);
-  // The sign-up form only works with a Resend key, so a fork without one does not show it.
-  const earlyAccess = Boolean(process.env.RESEND_API_KEY);
   const people = demoDay?.people.slice(0, 3) ?? [];
   // The demo teammate with the longest list stands in for a busy day.
   const busiest = demoDay ? buildView(demoDay).people.toSorted((a, b) => b.rows.length - a.rows.length)[0] : undefined;
@@ -58,11 +55,9 @@ export default function LandingPage() {
           <Link className="btn landing-btn landing-top-demo" href="/demo">
             Open the demo
           </Link>
-          {earlyAccess ? (
-            <a className="btn pink landing-btn" href="#early-access">
-              Get early access
-            </a>
-          ) : null}
+          <a className="btn pink landing-btn" href="https://github.com/chambits/brrrief">
+            Get it on GitHub
+          </a>
         </nav>
       </header>
 
@@ -74,11 +69,9 @@ export default function LandingPage() {
             <Link className="btn pink landing-btn" href="/demo">
               Open the demo brief
             </Link>
-            {earlyAccess ? (
-              <a className="btn landing-btn" href="#early-access">
-                Get early access
-              </a>
-            ) : null}
+            <a className="btn landing-btn" href="https://github.com/chambits/brrrief">
+              Get it on GitHub
+            </a>
           </div>
         </div>
         <figure className="thaw">
@@ -160,13 +153,10 @@ export default function LandingPage() {
         </dl>
       </section>
 
-      {earlyAccess ? (
-        <section className="landing-section" id="early-access">
-          <h2>Want this for your team?</h2>
-          <p>Brrrief is open source: <a href="https://github.com/chambits/brrrief">fork it on GitHub</a> and run it for your team. Rather not host it yourselves? Leave your email and we will tell you if a hosted version comes.</p>
-          <EarlyAccess />
-        </section>
-      ) : null}
+      <section className="landing-section">
+        <h2>Want this for your team?</h2>
+        <p>Brrrief is open source under the MIT licence. <a href="https://github.com/chambits/brrrief">Fork it on GitHub</a> and follow the setup guide to run it for your team.</p>
+      </section>
 
       <footer className="landing-foot">
         <Logo variant="mark" size={22} />

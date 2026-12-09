@@ -79,9 +79,6 @@ All are optional. The demo and the tests need none.
 | --- | --- |
 | `BRRRIEF_CHAT_WEBHOOK` | A Google Chat or Slack webhook address. `scripts/chat.mjs` posts the morning message to it when `chat.enabled` is on. Treat it as a secret: anyone who has it can post to the space |
 | `NEXT_PUBLIC_SITE_URL` | The website's address, for its metadata and sitemap |
-| `RESEND_API_KEY` | Turns on the landing page's sign-up form, which saves addresses as [Resend](https://resend.com) contacts |
-| `EARLY_ACCESS_SEGMENT_ID` | The Resend segment new contacts join |
-| `EARLY_ACCESS_NOTIFY_EMAIL`, `RESEND_EMAIL_DOMAIN` | Send a notice to this address, from this domain, on each sign-up |
 
 ## Commands
 

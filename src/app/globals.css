@@ -523,17 +523,6 @@ h1, h2, p { margin: 0; }
 .landing-rules { margin: 6px 0 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; }
 .landing-rules > div { padding: 14px 0; border-top: 2.5px dashed var(--rule); }
 .landing-rules dd { margin: 4px 0 0; color: var(--muted); }
-.signup { max-width: 640px; display: flex; flex-direction: column; gap: 8px; padding: 18px 22px; background: var(--paper); border: 3px solid var(--ink); border-radius: 8px; box-shadow: 5px 5px 0 var(--ink); }
-.signup label { font-family: var(--display); font-weight: 800; }
-.signup-row { display: flex; flex-wrap: wrap; gap: 12px; }
-.signup input[type='email'] { flex: 1 1 240px; min-width: 0; height: 48px; padding: 0 14px; background: var(--paper); border: 3px solid var(--ink); border-radius: 8px; font: inherit; color: var(--ink); }
-.signup input::placeholder { color: #6b7399; }
-.signup-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-.signup .btn { align-self: auto; }
-.signup .btn:disabled { opacity: 0.6; cursor: default; }
-.signup-note { font-size: 15px; color: var(--muted); }
-.signup-error { font-weight: 800; color: #a3123a; }
-.signup-done { max-width: 640px; padding: 16px 20px; background: var(--green); border: 3px solid var(--ink); border-radius: 8px; box-shadow: 5px 5px 0 var(--ink); font-weight: 800; color: var(--ink) !important; }
 .landing-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-top: 20px; border-top: 3px solid var(--ink); font-size: 15px; color: var(--muted); }
 .landing-foot span:first-of-type { font-family: var(--display); font-weight: 900; color: var(--ink); margin-right: auto; }
 @media (max-width: 700px) {
