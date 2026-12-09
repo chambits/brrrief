@@ -1,0 +1,22 @@
+name: Idea
+description: Suggest a change or a new tracker, code host or chat
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What your team needs
+      description: The problem in your standup, before any solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you suggest
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Page rules
+      description: The brief is read aloud in front of the team. See CONTRIBUTING.md.
+      options:
+        - label: The idea keeps every step on one 1280×720 screen and doesn't name or rank people on Today or the ice.

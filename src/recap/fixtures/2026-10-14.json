@@ -1,0 +1,295 @@
+{
+  "workspaceId": "demo",
+  "date": "2026-10-14",
+  "period": {
+    "kind": "daily",
+    "from": "2026-10-13",
+    "to": "2026-10-13"
+  },
+  "totals": {
+    "ticketsCreated": 3,
+    "ticketsDone": 1
+  },
+  "people": [
+    {
+      "personId": "p-nadia",
+      "name": "Nadia",
+      "role": "Mobile",
+      "items": [
+        {
+          "state": "in_progress",
+          "tickets": [
+            {
+              "key": "BIKE-412",
+              "url": "https://example.atlassian.net/browse/BIKE-412"
+            }
+          ],
+          "summary": "showing the unlock code offline"
+        }
+      ],
+      "reviewsGiven": [],
+      "kudosReceived": []
+    },
+    {
+      "personId": "p-emeka",
+      "name": "Emeka",
+      "role": "BE",
+      "items": [
+        {
+          "state": "done",
+          "tickets": [
+            {
+              "key": "BIKE-417",
+              "url": "https://example.atlassian.net/browse/BIKE-417"
+            }
+          ],
+          "summary": "city names sort the same on every screen"
+        },
+        {
+          "state": "in_review",
+          "tickets": [
+            {
+              "key": "BIKE-433",
+              "url": "https://example.atlassian.net/browse/BIKE-433"
+            }
+          ],
+          "summary": "station sync retries once"
+        }
+      ],
+      "reviewsGiven": [],
+      "kudosReceived": []
+    },
+    {
+      "personId": "p-ingrid",
+      "name": "Ingrid",
+      "role": "FE",
+      "items": [
+        {
+          "state": "in_review",
+          "tickets": [
+            {
+              "key": "BIKE-420",
+              "url": "https://example.atlassian.net/browse/BIKE-420"
+            }
+          ],
+          "summary": "station list keeps its place"
+        }
+      ],
+      "reviewsGiven": [],
+      "kudosReceived": []
+    },
+    {
+      "personId": "p-paulo",
+      "name": "Paulo",
+      "role": "BE",
+      "items": [
+        {
+          "state": "in_review",
+          "tickets": [
+            {
+              "key": "BIKE-377",
+              "url": "https://example.atlassian.net/browse/BIKE-377"
+            }
+          ],
+          "summary": "bikes in repair stay hidden"
+        }
+      ],
+      "reviewsGiven": [],
+      "kudosReceived": []
+    },
+    {
+      "personId": "p-yuki",
+      "name": "Yuki",
+      "role": "Mobile",
+      "items": [
+        {
+          "state": "in_progress",
+          "tickets": [
+            {
+              "key": "BIKE-359",
+              "url": "https://example.atlassian.net/browse/BIKE-359"
+            }
+          ],
+          "summary": "retrying failed payments overnight"
+        }
+      ],
+      "reviewsGiven": [],
+      "kudosReceived": []
+    },
+    {
+      "personId": "p-hana",
+      "name": "Hana",
+      "role": "QA",
+      "items": [],
+      "reviewsGiven": [],
+      "kudosReceived": []
+    }
+  ],
+  "newTickets": [
+    {
+      "keys": [
+        "BIKE-450",
+        "BIKE-451",
+        "BIKE-452"
+      ],
+      "summary": "guest checkout; damage reports",
+      "personIds": [
+        "p-yuki"
+      ]
+    }
+  ],
+  "frozen": [
+    {
+      "key": "BIKE-341",
+      "url": "https://example.atlassian.net/browse/BIKE-341",
+      "kind": "blocker",
+      "daysStale": 29,
+      "blocks": [
+        {
+          "key": "BIKE-342",
+          "url": "https://example.atlassian.net/browse/BIKE-342"
+        }
+      ]
+    },
+    {
+      "key": "BIKE-204",
+      "url": "https://example.atlassian.net/browse/BIKE-204",
+      "kind": "blocker",
+      "daysStale": 70,
+      "blocks": [
+        {
+          "key": "BIKE-398",
+          "url": "https://example.atlassian.net/browse/BIKE-398"
+        },
+        {
+          "key": "BIKE-399",
+          "url": "https://example.atlassian.net/browse/BIKE-399"
+        }
+      ]
+    },
+    {
+      "key": "BIKE-371",
+      "url": "https://example.atlassian.net/browse/BIKE-371",
+      "kind": "stuck",
+      "daysStale": 37,
+      "assigneeId": "p-hana"
+    },
+    {
+      "key": "BIKE-362",
+      "url": "https://example.atlassian.net/browse/BIKE-362",
+      "kind": "stuck",
+      "daysStale": 21,
+      "assigneeId": "p-ingrid"
+    },
+    {
+      "key": "BIKE-359",
+      "url": "https://example.atlassian.net/browse/BIKE-359",
+      "kind": "stuck",
+      "daysStale": 16,
+      "assigneeId": "p-yuki"
+    },
+    {
+      "key": "BIKE-342",
+      "url": "https://example.atlassian.net/browse/BIKE-342",
+      "kind": "stuck",
+      "daysStale": 11,
+      "assigneeId": "p-paulo",
+      "blockedBy": [
+        {
+          "key": "BIKE-341",
+          "url": "https://example.atlassian.net/browse/BIKE-341"
+        }
+      ]
+    },
+    {
+      "key": "BIKE-384",
+      "url": "https://example.atlassian.net/browse/BIKE-384",
+      "kind": "stuck",
+      "daysStale": 8,
+      "assigneeId": "p-hana",
+      "change": "new"
+    },
+    {
+      "key": "BIKE-391",
+      "url": "https://example.atlassian.net/browse/BIKE-391",
+      "kind": "stuck",
+      "daysStale": 8,
+      "change": "new"
+    },
+    {
+      "key": "BIKE-393",
+      "url": "https://example.atlassian.net/browse/BIKE-393",
+      "kind": "stuck",
+      "daysStale": 8,
+      "assigneeId": "p-nadia",
+      "change": "new"
+    }
+  ],
+  "thawed": [
+    {
+      "key": "BIKE-366",
+      "url": "https://example.atlassian.net/browse/BIKE-366"
+    }
+  ],
+  "frozenOverflow": [],
+  "parked": [
+    {
+      "kind": "on_hold",
+      "count": 6,
+      "tickets": [
+        {
+          "key": "BIKE-233",
+          "url": "https://example.atlassian.net/browse/BIKE-233"
+        },
+        {
+          "key": "BIKE-298",
+          "url": "https://example.atlassian.net/browse/BIKE-298"
+        },
+        {
+          "key": "BIKE-305",
+          "url": "https://example.atlassian.net/browse/BIKE-305"
+        },
+        {
+          "key": "BIKE-327",
+          "url": "https://example.atlassian.net/browse/BIKE-327"
+        },
+        {
+          "key": "BIKE-346",
+          "url": "https://example.atlassian.net/browse/BIKE-346"
+        },
+        {
+          "key": "BIKE-381",
+          "url": "https://example.atlassian.net/browse/BIKE-381"
+        }
+      ]
+    },
+    {
+      "kind": "waiting_todo",
+      "count": 20,
+      "tickets": [
+        {
+          "key": "BIKE-118",
+          "url": "https://example.atlassian.net/browse/BIKE-118"
+        },
+        {
+          "key": "BIKE-126",
+          "url": "https://example.atlassian.net/browse/BIKE-126"
+        },
+        {
+          "key": "BIKE-140",
+          "url": "https://example.atlassian.net/browse/BIKE-140"
+        }
+      ],
+      "nudge": "Oldest is BIKE-118."
+    }
+  ],
+  "alerts": [],
+  "boss": {
+    "kind": "long_winter",
+    "title": "the Long Winter",
+    "healthStart": 14,
+    "healthPrevious": 10,
+    "healthNow": 9,
+    "clearedThisSeason": 5
+  }
+}

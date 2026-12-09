@@ -1,0 +1,43 @@
+{
+  "name": "brrrief",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://brrrief.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chambits/brrrief.git"
+  },
+  "bugs": "https://github.com/chambits/brrrief/issues",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "check-config": "node scripts/check-config.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@dicebear/core": "^11.0.0",
+    "@dicebear/styles": "^11.0.0",
+    "@vercel/analytics": "^2.0.1",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
