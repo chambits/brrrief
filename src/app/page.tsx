@@ -16,6 +16,12 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+const RUN_STEPS = [
+  { step: 'Fork it, privately', text: 'Your fork will hold your team’s ticket summaries, so keep it private.' },
+  { step: 'Describe your team', text: 'One config file: the people, the Jira project, the repositories and your board’s statuses.' },
+  { step: 'Create the routine', text: 'A scheduled Claude Code routine writes the day’s brief every working morning.' },
+];
+
 // The longer a ticket sits, the bigger its drawing in the hero.
 const HERO_SIZES = [84, 104, 124, 148];
 
@@ -63,6 +69,7 @@ export default function LandingPage() {
 
       <section className="hero">
         <div className="hero-words">
+          <p className="eyebrow">Free and open source · MIT licence</p>
           <h1>Yesterday’s work, ready for standup.</h1>
           <p>What each person moved, what needs a hand, and the tickets that have gone cold. Brrrief turns yesterday’s Jira and GitHub activity into one page your team steps through together.</p>
           <div className="hero-actions">
@@ -153,15 +160,45 @@ export default function LandingPage() {
         </dl>
       </section>
 
-      <section className="landing-section">
-        <h2>Want this for your team?</h2>
-        <p>Brrrief is open source under the MIT licence. <a href="https://github.com/chambits/brrrief">Fork it on GitHub</a> and follow the setup guide to run it for your team.</p>
+      <section className="landing-section" id="run-it">
+        <h2>Run it for your team</h2>
+        <p>Allow about an hour. There is no server or database to look after: a Claude Code routine collects yesterday’s work each morning and publishes the brief.</p>
+        <ol className="landing-run">
+          {RUN_STEPS.map(({ step, text }, k) => (
+            <li key={step}>
+              <span className="landing-run-num">{k + 1}</span>
+              <strong>{step}</strong>
+              <span>{text}</span>
+            </li>
+          ))}
+        </ol>
+        <dl className="landing-rules">
+          <div>
+            <dt>What you need</dt>
+            <dd>A Jira Cloud project, your GitHub repositories, and a Claude plan that includes Claude Code routines.</dd>
+          </div>
+          <div>
+            <dt>Your tickets stay yours</dt>
+            <dd>The data lives in your private fork and your private brief. No Brrrief service ever sees it.</dd>
+          </div>
+        </dl>
+        <div className="hero-actions">
+          <a className="btn pink landing-btn" href="https://github.com/chambits/brrrief/blob/main/docs/setup.md">
+            Read the setup guide
+          </a>
+          <a className="btn landing-btn" href="https://github.com/chambits/brrrief">
+            Get it on GitHub
+          </a>
+        </div>
       </section>
 
       <footer className="landing-foot">
         <Logo variant="mark" size={22} />
         <span>Brrrief</span>
-        <a href="https://github.com/chambits/brrrief">Source on GitHub</a>
+        <a href="https://github.com/chambits/brrrief/blob/main/docs/setup.md">Setup guide</a>
+        <a href="https://github.com/chambits/brrrief">GitHub</a>
+        <a href="https://github.com/chambits/brrrief/issues/new/choose">Report a bug</a>
+        <a href="https://github.com/chambits/brrrief/blob/main/LICENSE">MIT licence</a>
         <span>
           Avatars drawn with <a href="https://www.dicebear.com">DiceBear</a> voxel-art (CC0).
         </span>
