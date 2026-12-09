@@ -163,7 +163,7 @@ export default function LandingPage() {
       {earlyAccess ? (
         <section className="landing-section" id="early-access">
           <h2>Want this for your team?</h2>
-          <p>Brrrief is early: it runs for one team today. Leave your email and we will tell you when other teams can use it. It may also be released as open source.</p>
+          <p>Brrrief is open source: <a href="https://github.com/chambits/brrrief">fork it on GitHub</a> and run it for your team. Rather not host it yourselves? Leave your email and we will tell you if a hosted version comes.</p>
           <EarlyAccess />
         </section>
       ) : null}
@@ -171,6 +171,7 @@ export default function LandingPage() {
       <footer className="landing-foot">
         <Logo variant="mark" size={22} />
         <span>Brrrief</span>
+        <a href="https://github.com/chambits/brrrief">Source on GitHub</a>
         <span>
           Avatars drawn with <a href="https://www.dicebear.com">DiceBear</a> voxel-art (CC0).
         </span>
