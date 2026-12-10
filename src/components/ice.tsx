@@ -143,25 +143,6 @@ function TileShape({ x, base, f, fresh }: { x: number; base: number; f: number; 
 const PAD = 2;
 const boxOf = (f: number) => ({ width: r1(f + depthOf(f) + PAD * 2), height: r1(f + depthOf(f) + PAD * 2) });
 
-// A plain cube with no ticket.
-export function IceCube({ variant, frozeToday, size = ICE_SIZES.cube }: { variant: CubeVariant; frozeToday?: boolean; size?: number }) {
-  const box = boxOf(size);
-  return (
-    <svg width={box.width} height={box.height} viewBox={`0 0 ${box.width} ${box.height}`} aria-hidden="true">
-      <CubeShape x={PAD} top={PAD} f={size} variant={variant} frozeToday={frozeToday} />
-    </svg>
-  );
-}
-
-export function ThawedTile({ fresh, size = ICE_SIZES.cube }: { fresh: boolean; size?: number }) {
-  const box = boxOf(size);
-  return (
-    <svg width={box.width} height={box.height} viewBox={`0 0 ${box.width} ${box.height}`} aria-hidden="true">
-      <TileShape x={PAD} base={box.height - PAD} f={size} fresh={fresh} />
-    </svg>
-  );
-}
-
 export type RowCube = { variant: CubeVariant; frozeToday: boolean };
 
 // The boss: cubes (blockers first, as given) then thawed tiles, on one baseline. Always a single
