@@ -59,7 +59,7 @@ export default function LandingPage() {
     <main className="landing">
       <header className="landing-top">
         <Link className="logo-link" href="/" aria-label="Brrrief home">
-          <Logo variant="lockup" size={26} />
+          <Logo variant="lockup" size={30} />
         </Link>
         <nav className="landing-top-actions" aria-label="Brrrief">
           <Link className="btn landing-btn landing-top-demo" href="/demo">
