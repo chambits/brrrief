@@ -114,6 +114,14 @@ each step as worked, skipped or failed.
 The routine can run more than once a day, for example again just before standup. Each run covers
 the time since the previous one, so nothing is counted twice, and the chat message is posted only once.
 
+## Changing a rule for your team
+
+To make the collector work differently for your team, for example to count each brief from a
+different moment, don't edit `collector/COLLECT.md`. Write the rule in a new file,
+`collector/LOCAL.md`, and commit it in your private copy. The routine reads it after COLLECT.md and
+follows it where the two differ. Because the public repository never has that file, `git pull
+upstream main` keeps working without conflicts.
+
 ## When something goes wrong
 
 - **The tests fail in the routine.** The routine stops and yesterday's brief stays up. Its report

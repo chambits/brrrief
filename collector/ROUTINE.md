@@ -18,7 +18,9 @@ choice, and where something cannot be done, skip that step and say so in your fi
 ## Steps
 
 1. Read `collector/COLLECT.md` and `brrrief.config.json` in full, then the newest file in `data/`.
-   COLLECT.md is the authority for every rule; follow it exactly.
+   COLLECT.md is the authority for every rule; follow it exactly. If `collector/LOCAL.md` exists,
+   read it too: it holds this team's own changes, and where it differs from COLLECT.md or from
+   these steps, LOCAL.md wins.
 2. The brief's date is today's date in the team's time zone, `timeZone` in the config
    (`TZ=<timeZone> date +%F`).
    The activity window runs from the previous brief's run to now, as COLLECT.md defines it. If

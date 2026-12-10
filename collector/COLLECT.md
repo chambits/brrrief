@@ -1,7 +1,8 @@
 # Collecting a day's brief
 
 These are the steps a Claude routine (or a person) follows to write one day's data file. Everything
-team-specific comes from `brrrief.config.json`; nothing in this file names a team.
+team-specific comes from `brrrief.config.json`; nothing in this file names a team. A team that wants a
+rule to work differently writes that rule in `collector/LOCAL.md`, which overrides this file.
 
 The output is `data/YYYY-MM-DD.json`, where the date is the day the brief is presented. Its shape is
 `src/recap/schema.ts`. The page's wording and rules are code; this step only supplies facts and

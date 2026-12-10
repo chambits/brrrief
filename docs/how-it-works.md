@@ -137,3 +137,6 @@ Each layer meets the next only through the recap JSON, so most extensions stay o
   and run `npm test` and `render.mjs`.
 - **A new page rule:** change `view.ts` and its tests; the schema changes only if new facts are
   needed.
+- **One team's own collection rule:** write it in `collector/LOCAL.md` in that team's copy. It
+  overrides COLLECT.md, and since the public repository has no such file, pulling new versions
+  never conflicts with it.
