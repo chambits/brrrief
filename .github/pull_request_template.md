@@ -1,3 +1,5 @@
+<!-- The title becomes the commit summary: an instruction such as "Add Linear as a tracker", 72 characters or fewer. See CONTRIBUTING.md. -->
+
 ## What this changes
 
 ## How I checked it

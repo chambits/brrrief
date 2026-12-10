@@ -48,6 +48,25 @@ you build it. [Extending it](docs/how-it-works.md#extending-it) shows where each
 
 ## Pull requests
 
-- Keep each one to a single change, with a title that says what it does.
+- Keep each one to a single change, with a title that says what it does. Pull requests are
+  squash-merged, so the title becomes the commit summary: follow the rules below.
 - Add or update tests for page rules (`src/recap/view.ts`) and the schema.
 - By contributing, you agree that your work is released under the [MIT licence](LICENSE).
+
+## Commit messages
+
+Write the summary as a short instruction, the way the history already reads:
+
+```
+Keep the Unblocked card's tags clear of the ticket's underline
+
+When the tags wrapped below the key there was no row gap, so they sat on
+its underline.
+```
+
+- **Summary:** imperative ("Add", "Fix", "Keep", not "Added" or "Fixes"), a capital first letter,
+  no full stop, and 72 characters or fewer.
+- **Body:** after a blank line, say why the change is needed when the summary doesn't. Wrap at 72.
+- **One change per commit.** A fix and an unrelated tidy-up are two commits.
+- No prefixes such as `feat:` or `fix:`. Brrrief isn't versioned yet, so they would add rules
+  without adding anything.
