@@ -14,6 +14,11 @@ tickets have gone cold.
 Tickets that sit still freeze. A ticket with no status change for a week joins **the ice**, and the
 ice gets thicker at 14, 30 and 60 days. The team's shared goal each week is to thaw it.
 
+Each teammate gets a step of their own: what waits on them to review, what they moved since the last
+brief, and anything of theirs that could use a hand.
+
+![A teammate's step in the demo brief](docs/teammate.png)
+
 - **Built for one shared screen.** Every step fits 1280×720 without scrolling.
 - **No blame.** The Today and ice steps never name a person. There are no rankings or review counts.
 - **One HTML file.** The brief is a single self-contained page, so it can be hosted anywhere.
