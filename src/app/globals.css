@@ -276,7 +276,8 @@ h1, h2, p { margin: 0; }
 .tag-mini.is-role { margin-top: 4px; background: var(--sky); color: var(--ink); font-size: 13px; }
 .tag-row { display: inline-flex; align-self: center; gap: 6px; }
 .tag-row:empty { display: none; }
-.unblocked-what { gap: 0 8px; }
+/* Room for the key's underline when the tags wrap below it. */
+.review-item .unblocked-what { gap: 6px 8px; }
 .unblocked-what a { font-size: 17px; }
 .review-empty { padding-top: 2px; font-size: 17px; font-weight: 700; }
 .turn-box i, .turn-keys i { font-family: var(--display); font-style: normal; font-weight: 800; font-size: 15px; color: var(--muted); white-space: nowrap; }
