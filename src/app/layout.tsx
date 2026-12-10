@@ -23,7 +23,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en" className={`${rubik.variable} ${nunito.variable}`}>
       <body>
         {children}
-        <Analytics />
+        {/* Vercel sets VERCEL at build time; elsewhere the analytics script doesn't exist. */}
+        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   );
