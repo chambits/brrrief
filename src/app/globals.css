@@ -74,7 +74,9 @@ h1, h2, p { margin: 0; }
 .top-date { display: flex; flex-direction: column; gap: 2px; }
 .top-date .eyebrow { font-family: var(--display); font-weight: 700; letter-spacing: 0.12em; line-height: 1.2; }
 .top-title h1 { font-family: var(--display); font-weight: 900; font-size: 28px; line-height: 1; white-space: nowrap; }
-.logo-tile { display: inline-flex; align-items: center; height: 50px; padding: 0 14px; background: var(--paper); border: 3px solid var(--ink); border-radius: 8px; box-shadow: 3px 3px 0 var(--ink); }
+/* The logo as a link home: no link colour or underline. */
+.logo-link { display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; border-radius: 8px; }
+.logo-link:hover { color: var(--ink); }
 
 /* Logo wordmark: sized in em, so font-size scales all of it. */
 .brrrief { --brrrief-text: #1f2340; --brrrief-shiver: #3a6db5; display: inline-flex; align-items: center; font-family: var(--font-rubik), sans-serif; font-weight: 900; line-height: 1; white-space: nowrap; color: var(--brrrief-text); }

@@ -58,9 +58,9 @@ export default function LandingPage() {
   return (
     <main className="landing">
       <header className="landing-top">
-        <span className="logo-tile">
+        <Link className="logo-link" href="/" aria-label="Brrrief home">
           <Logo variant="lockup" size={26} />
-        </span>
+        </Link>
         <nav className="landing-top-actions" aria-label="Brrrief">
           <Link className="btn landing-btn landing-top-demo" href="/demo">
             Open the demo

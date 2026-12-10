@@ -9,5 +9,5 @@ export default function DemoPage() {
   const library = loadDemo();
   const latest = library.days.at(-1);
   if (!latest) throw new Error('No sample days found in the fixtures folder');
-  return <RecapPage library={library} date={latest.date} eyebrow="Demo brief" />;
+  return <RecapPage library={library} date={latest.date} eyebrow="Demo brief" homeHref="/" />;
 }

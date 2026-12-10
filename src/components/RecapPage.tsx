@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { Library } from '@/recap/load';
 import { buildView } from '@/recap/view';
 import { Logo } from './Logo';
@@ -5,8 +6,9 @@ import { CubeIcon } from './art';
 import { Avatar, IcePanel, NewPanel, PersonPanel, TodayPanel } from './panels';
 import { Stepper, type Step } from './Stepper';
 
-// One day's recap: Today, a step per teammate, The ice, then New & parked.
-export function RecapPage({ library, date, eyebrow = 'Daily brief' }: { library: Library; date: string; eyebrow?: string }) {
+// One day's recap: Today, a step per teammate, The ice, then New & parked. `homeHref` links the logo
+// home on the website; the single-file brief has no home to go to, so it leaves it out.
+export function RecapPage({ library, date, eyebrow = 'Daily brief', homeHref }: { library: Library; date: string; eyebrow?: string; homeHref?: string }) {
   const at = library.days.findIndex((day) => day.date === date);
   const view = buildView(library.days[at], library.days[at - 1]?.date);
 
@@ -24,7 +26,14 @@ export function RecapPage({ library, date, eyebrow = 'Daily brief' }: { library:
 
   const heading = (
     <div className="top-title">
-      <Logo variant="lockup" size={28} />
+      {homeHref ? (
+        // _top: the landing page shows this page in a frame, and home should replace the whole page.
+        <Link className="logo-link" href={homeHref} target="_top" aria-label="Brrrief home">
+          <Logo variant="lockup" size={28} />
+        </Link>
+      ) : (
+        <Logo variant="lockup" size={28} />
+      )}
       <div className="top-date">
         <span className="eyebrow">{eyebrow}</span>
         <h1>{view.title}</h1>
