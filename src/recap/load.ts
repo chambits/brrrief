@@ -31,7 +31,8 @@ export type Library = { days: Recap[]; sample: boolean };
 // The invented team, always available at /demo.
 export const loadDemo = cache((): Library => ({ days: readDays(FIXTURE_DIR), sample: true }));
 
-// Oldest first. Cached so the pages and the avatar route read the files once per build worker.
+// Oldest first. React's cache() lasts one render, so a page that asks more than once reads the
+// files once; each page and the avatar route still read them for themselves.
 export const loadLibrary = cache((): Library => {
   const real = readDays(DATA_DIR);
   return real.length > 0 ? { days: real, sample: false } : loadDemo();
